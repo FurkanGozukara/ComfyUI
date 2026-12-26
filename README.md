@@ -1,3 +1,84 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# ComfyUI: 1-Click Installer, Ready Presets and Tutorials
+
+**ComfyUI runs image, video, audio and 3D models as node graphs on your own PC. SECourses installs it in one click with ready presets for the newest models.**
+
+<a href="https://www.patreon.com/posts/105023709"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="ComfyUI Auto Installer: 1-Click Windows, Linux &amp; Cloud With Presets"></a>
+<a href="https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)
+
+ComfyUI is the open-source node editor by Comfy Org for generative AI. You connect loaders, samplers and other nodes into a workflow and run it locally.
+
+This fork is a snapshot from October 2025 with one changed package version. The SECourses installer downloads the current official ComfyUI instead, then adds the custom nodes, Sage Attention, xFormers and Flash Attention, and a folder of presets that you open and run.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.youtube.com/vi/nxsCBTcCVp4/maxresdefault.jpg" width="100%" alt="Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows"></a><br><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><b>Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows</b></a><br><a href="https://furkangozukara.com/videos/comfyui-for-beginners-install-it-then-create-and-edit-ai-images-with/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=RrQdt9pao_U"><img src="https://img.youtube.com/vi/RrQdt9pao_U/maxresdefault.jpg" width="100%" alt="ComfyUI for Beginners Made Easy: Install on Windows and Get FLUX 3 Klein Ready"></a><br><a href="https://www.youtube.com/watch?v=RrQdt9pao_U"><b>ComfyUI for Beginners Made Easy: Install on Windows and Get FLUX 3 Klein Ready</b></a><br><a href="https://furkangozukara.com/videos/install-comfyui-the-easy-way-flux-3-klein-ready-on-windows-in-a-few/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=sdD3--WbHZk"><img src="https://img.youtube.com/vi/sdD3--WbHZk/maxresdefault.jpg" width="100%" alt="How to Update ComfyUI to V147 and SwarmUI on Windows: Zips, Bat Files, Models &amp; Presets"></a><br><a href="https://www.youtube.com/watch?v=sdD3--WbHZk"><b>How to Update ComfyUI to V147 and SwarmUI on Windows: Zips, Bat Files, Models &amp; Presets</b></a><br><a href="https://furkangozukara.com/videos/don-t-reinstall-comfyui-update-comfyui-swarmui-models-and-presets-the/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=yOj9PYq3XYM"><img src="https://img.youtube.com/vi/yOj9PYq3XYM/maxresdefault.jpg" width="100%" alt="Generate AI Images 2x Faster in ComfyUI and SwarmUI: NVFP4 and CUDA 13 on RTX 50 Explained"></a><br><a href="https://www.youtube.com/watch?v=yOj9PYq3XYM"><b>Generate AI Images 2x Faster in ComfyUI and SwarmUI: NVFP4 and CUDA 13 on RTX 50 Explained</b></a><br><a href="https://furkangozukara.com/videos/make-ai-images-2x-faster-on-rtx-50-gpus-nvfp4-with-cuda-13-in-comfyui/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=KgUhPAOjagI"><img src="https://img.youtube.com/vi/KgUhPAOjagI/maxresdefault.jpg" width="100%" alt="Generative AI Full Course - Lecture 1: Make AI Images on Your Own PC Starting From Scratch"></a><br><a href="https://www.youtube.com/watch?v=KgUhPAOjagI"><b>Generative AI Full Course - Lecture 1: Make AI Images on Your Own PC Starting From Scratch</b></a><br><a href="https://furkangozukara.com/videos/generative-ai-full-course-lecture-1-from-a-fresh-windows-pc-to-your/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=xZrlD-WVT8s"><img src="https://img.youtube.com/vi/xZrlD-WVT8s/maxresdefault.jpg" width="100%" alt="Full ComfyUI on a Free Colab T4 With Manager and a Model Downloader: The Complete Setup"></a><br><a href="https://www.youtube.com/watch?v=xZrlD-WVT8s"><b>Full ComfyUI on a Free Colab T4 With Manager and a Model Downloader: The Complete Setup</b></a><br><a href="https://furkangozukara.com/videos/run-full-comfyui-on-any-laptop-with-a-free-google-colab-gpu-nothing/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/): ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models.
+- [ComfyUI 1-Click Installer With Sage Attention on Windows: Install, Launch and Update](https://furkangozukara.com/guides/comfyui-1-click-install-sage-attention-windows/): Install ComfyUI on Windows with the 1-click installer: Sage Attention, Triton, xFormers and Flash Attention on Torch 2.13 and CUDA 13, plus launch flags.
+- [SwarmUI vs ComfyUI: Which to Use and How to Run Them Together](https://furkangozukara.com/guides/swarmui-vs-comfyui/): SwarmUI generates through ComfyUI: same images, a 2% speed gap in our RTX 5090 test. Decision table, setup per install, shared models, multi-GPU, LAN sharing.
+- [CUDA Out of Memory in ComfyUI: Fixes by Error Text and Stage](https://furkangozukara.com/guides/fix-cuda-out-of-memory-comfyui-swarmui/): CUDA out of memory in ComfyUI or SwarmUI? Match the error and failing node to its fix, see why --lowvram stopped helping, and what lower VRAM cost in 3 tests.
+- [Generative AI Full Course: ComfyUI Tutorial for Image, Video, Audio & 3D (14 Lectures)](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/): Learn generative AI on your own computer with this free 14-lecture ComfyUI course: AI images, photo editing, LoRA training, AI video, voice, music and 3D.
+- [ComfyUI: 1-Click Installer, Presets and Tutorials](https://furkangozukara.com/topics/comfyui/): Our maintained ComfyUI auto installer (Windows, Linux, RunPod, Massed Compute, SimplePod) with Sage Attention, Triton and ready presets, plus every ComfyUI tutorial, update log and preset release.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ComfyUI Install & FLUX 3 Klein: The Complete Beginner Tutorial](https://www.patreon.com/posts/172760666)**: ComfyUI beginner tutorial: install on Windows and learn FLUX 3 Klein with 16 core examples, precise image edits, RTX 5090 tests and launcher tuning. ([guide](https://furkangozukara.com/apps/comfyui-install-flux-3-klein-the-complete-beginner-tutorial/))
+- **[ComfyUI Latest Updates: New Models, Presets and Improvements](https://www.patreon.com/posts/173170104)**: ComfyUI update log with the latest four releases; V144 adds ten presets for Fibo 2.0, MOSS Image Edit and FastH3 Omni, for 106 ready presets in total. ([guide](https://furkangozukara.com/apps/comfyui-latest-updates-new-models-presets-and-improvements/))
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+
+## ❓ Questions and answers
+
+**How do I install ComfyUI with one click?**
+
+Download the zip from the [ComfyUI Auto Installer post on Patreon](https://www.patreon.com/posts/105023709) and run the Windows installer. RunPod, SimplePod, Massed Compute and Google Colab are covered too.
+
+**Which Python version does the installer need?**
+
+Python 3.11 or newer; 3.12 is recommended.
+
+**Can I use ComfyUI without building node graphs?**
+
+Yes. Open one of the SECourses presets, or use SwarmUI, which runs ComfyUI in the background.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <div align="center">
 
 # ComfyUI
